@@ -104,11 +104,13 @@ An AI-powered research platform for organizing academic papers and enabling mult
 
 ---
 
+
 ## 🐍 Contribution Journey
 
-![GitHub Contribution Graph](https://ghchart.rshah.org/9B8CFF/Gagankhurana-12)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Gagankhurana-12/Gagankhurana-12/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+</p>
 
----
 
 ## 🤝 Let's Connect
 
